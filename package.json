@@ -1,0 +1,24 @@
+{
+  "name": "discord-meeting-analyzer",
+  "version": "1.0.0",
+  "description": "Discord bot that analyzes meeting recordings and generates professional meeting minutes using Gemini 2.5 Pro",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "register-commands": "tsx src/register-commands.ts",
+    "test": "tsx src/test-local.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^1.25.0",
+    "ai": "^4.1.11",
+    "discord.js": "^14.17.3",
+    "dotenv": "^17.2.3",
+    "googleapis": "^144.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
